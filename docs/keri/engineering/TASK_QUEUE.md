@@ -8,7 +8,7 @@ Read root `AGENTS.md`. Erik authorizes execution and publication. Checking the q
 |---|---|---|---|
 | 001 | Repository investigation | Reviewed | [Report 001](reports/REPORT_001_REPOSITORY_INVESTIGATION.md) |
 | 002 | Baseline validation | Reviewed; build and initial Acid800 baseline accepted with qualifications | [Assignment](assignments/ASSIGNMENT_002_BASELINE_VALIDATION.md), [Report](reports/REPORT_002_BASELINE_VALIDATION.md) |
-| 003 | Baseline stabilization and acceptance preparation | Proposed; awaiting assignment and execution authorization | Not yet published |
+| 003 | Baseline stabilization and acceptance preparation | Published; awaiting execution authorization | [Assignment 003](assignments/ASSIGNMENT_003_BASELINE_STABILIZATION.md) |
 
 ## Open items
 - Persistent isolated build directory.
